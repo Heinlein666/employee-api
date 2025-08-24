@@ -1,4 +1,4 @@
-package com.example.employeecrud;
+package com.example.employeeCrud;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
